@@ -1,17 +1,20 @@
 import { motion } from 'motion/react';
 import { ArrowRight } from 'lucide-react';
-
-const platforms = [
-  "Long-form Articles",
-  "Quick Summeries",
-  "Social Media Posts",
-  "Website Articles",
-  "Book Chapters",
-  "Case Studies",
-  "Whitepapers"
-];
+import { useLanguage } from '../../context/LanguageContext';
 
 export default function SectionEcosystem() {
+  const { t } = useLanguage();
+
+  const platforms = [
+    t("Long-form Articles", "लंबे लेख"),
+    t("Quick Summaries", "छोटे सारांश"),
+    t("Social Media Posts", "सोशल मीडिया पोस्ट"),
+    t("Website Articles", "वेबसाइट लेख"),
+    t("Book Chapters", "किताब के अध्याय"),
+    t("Case Studies", "केस स्टडीज़"),
+    t("Whitepapers", "रिपोर्ट्स")
+  ];
+
   return (
     <section className="py-32 bg-[#000000] text-white overflow-hidden relative border-b border-white/10">
       <div className="max-w-6xl mx-auto px-6">
@@ -22,13 +25,16 @@ export default function SectionEcosystem() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1 }}
-            className="lg:w-1/3"
+            className="lg:w-1/3 text-center lg:text-left"
           >
-            <h2 className="font-display text-4xl md:text-6xl font-bold mb-6">ONE TALK, <br/>MANY FORMATS</h2>
+            <h2 className="font-display text-4xl md:text-6xl font-bold mb-6">
+              {t("ONE TALK,", "एक बातचीत,")} <br/>
+              {t("MANY FORMATS", "कई रूप")}
+            </h2>
             <p className="text-white/60 text-xl font-light leading-relaxed mb-8">
-              We take one really good interview and turn it into all the content you need. Written in simple English, easily readable.
+              {t("We take one really good interview and turn it into all the content you need. Written in simple English, easily readable.", "हम एक बेहतरीन इंटरव्यू लेते हैं और उसे आपकी ज़रूरत के हर फॉर्मेट में बदल देते हैं। सरल भाषा में लिखा हुआ, जिसे आसानी से समझा जा सके।")}
             </p>
-            <div className="w-32 h-[1px] bg-white/20" />
+            <div className="w-32 h-[1px] bg-white/20 mx-auto lg:mx-0" />
           </motion.div>
 
           <div className="lg:w-2/3 w-full relative">
@@ -42,19 +48,31 @@ export default function SectionEcosystem() {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8 }}
-                className="w-48 h-48 rounded-full border border-white/40 bg-[#0a0a0a] backdrop-blur-md flex flex-col items-center justify-center p-6 text-center select-none"
+                className="w-48 h-48 rounded-full border border-white/40 bg-[#0a0a0a] backdrop-blur-md flex flex-col items-center justify-center p-6 text-center select-none shrink-0"
               >
                 <div className="text-white font-display text-5xl mb-2">1</div>
-                <div className="text-xs uppercase tracking-widest font-bold">Good<br/>Interview</div>
+                <div className="text-xs uppercase tracking-widest font-bold">
+                  {t("Good", "सफल")}<br/>{t("Interview", "इंटरव्यू")}
+                </div>
               </motion.div>
 
               {/* Connector */}
+              <motion.div
+                initial={{ opacity: 0 }}
+                whileInView={{ opacity: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8, delay: 0.4 }}
+                className="md:hidden flex flex-col items-center text-white my-4"
+              >
+                <div className="w-[1px] h-12 bg-white" />
+                <ArrowRight className="w-5 h-5 flex-shrink-0 -mt-2 rotate-90" />
+              </motion.div>
               <motion.div
                 initial={{ width: 0, opacity: 0 }}
                 whileInView={{ width: 64, opacity: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8, delay: 0.4 }}
-                className="hidden md:flex items-center text-white overflow-hidden"
+                className="hidden md:flex items-center text-white overflow-hidden shrink-0"
               >
                 <div className="h-[1px] w-full bg-white" />
                 <ArrowRight className="w-5 h-5 flex-shrink-0 -ml-2" />
