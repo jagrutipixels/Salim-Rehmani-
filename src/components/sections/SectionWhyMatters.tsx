@@ -18,18 +18,18 @@ export default function SectionWhyMatters() {
           </div>
           <h2 className="font-display text-4xl md:text-5xl lg:text-7xl font-bold mb-12 leading-[1.05]">
             {t("NOBODY TALKS ABOUT", "कोई इस बारे में बात नहीं करता कि")} <br className="hidden md:block"/>
-            <span className="italic font-serif text-black/50">{t("HOW THE SAUSAGE IS MADE.", "परदे के पीछे क्या होता है।")}</span>
+            <span className="italic font-serif text-black/50">{t("HOW THE SAUSAGE IS MADE.", "कि परदे के पीछे असलियत क्या है।")}</span>
           </h2>
           
           <div className="space-y-8 text-xl font-light text-black/70 leading-relaxed text-left mx-auto max-w-3xl">
             <p>
-              {t("Most companies just want to sell you their products. They build massive factories but never talk about the sleepless nights and the failures that got them there.", "ज़्यादातर कंपनियाँ सिर्फ़ अपने उत्पाद बेचना चाहती हैं। वे बड़े-बड़े कारख़ाने लगाती हैं लेकिन कभी उन रातों और असफलताओं के बारे में नहीं बतातीं जिन्होंने उन्हें यहाँ तक पहुँचाया।")}
+              {t("Most companies just want to sell you their products. They build massive factories but never talk about the sleepless nights and the failures that got them there.", "ज्यादातर कंपनियां अपनी चीजें बेचना चाहती हैं। वो बड़ी फैक्टरियां तो खड़ी कर देते हैं, पर कभी उन रातों और मुश्किल दिनों की बात नहीं करते जिनकी वजह से वो वहां पहुंचे।")}
             </p>
             <p>
-              {t("We wanted to change that. We want to preserve the real stories. The gritty, unpolished truth of running a business in the real world. We believe that sharing the tough lessons can help the next generation of builders.", "हम इसे बदलना चाहते थे। हम असली कहानियों को सँजोना चाहते हैं। असली दुनिया में व्यापार चलाने का सच्चा अनुभव। हमारा मानना है कि इन मुश्किल सबकों को साझा करने से नए लोगों को मदद मिल सकती है।")}
+              {t("We wanted to change that. We want to preserve the real stories. The gritty, unpolished truth of running a business in the real world. We believe that sharing the tough lessons can help the next generation of builders.", "हम इसे बदलना चाहते थे। हम असली कहानियों को बचाकर रखना चाहते हैं - वो सच जो रीयल दुनिया में बिजनेस चलाने पर मिलता है। हमें यकीन है कि इन मुश्किलों से सीखकर आने वाली पीढ़ी को भी मदद मिलेगी।")}
             </p>
             <p className="text-black font-semibold text-2xl">
-              {t("It's not just about what we build. It's about remembering how hard it was to build it.", "यह सिर्फ़ इसके बारे में नहीं है कि हम क्या बनाते हैं। यह याद रखने के बारे में है कि इसे बनाना कितना मुश्किल था।")}
+              {t("It's not just about what we build. It's about remembering how hard it was to build it.", "ये सिर्फ इसके बारे में नहीं है कि हम क्या बना रहे हैं। ये याद रखने के बारे में भी है कि उसे बनाना कितना मुश्किल था।")}
             </p>
           </div>
         </motion.div>

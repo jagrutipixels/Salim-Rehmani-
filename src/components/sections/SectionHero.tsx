@@ -41,7 +41,7 @@ export default function SectionHero() {
         >
           <span className="w-2 h-2 rounded-full bg-white"></span>
           <span className="text-white text-xs uppercase tracking-[0.2em] font-medium">
-            {t("By Faisal Roofing Solution", "फैसल रूफिंग सोल्यूशन द्वारा")}
+            {t("By Faisal Roofing Solution", "फैसल रूफिंग की तरफ से")}
           </span>
         </motion.div>
 
@@ -52,7 +52,7 @@ export default function SectionHero() {
           className="font-display text-5xl md:text-7xl lg:text-[100px] font-bold leading-[1] tracking-tight text-white mb-8"
         >
           {t("REAL STORIES", "सच्ची कहानियाँ")} <br/>
-          <span className="text-white/50 italic font-serif font-light">{t("OF HARD WORK", "कड़ी मेहनत की")}</span>
+          <span className="text-white/50 italic font-serif font-light">{t("OF HARD WORK", "मेहनत और लगन की")}</span>
         </motion.h1>
 
         <motion.p
@@ -63,7 +63,7 @@ export default function SectionHero() {
         >
           {t(
             "We sit down with people who actually build our cities. Honest conversations with leaders in construction, business, and technology about what it takes to succeed.",
-            "हम उन लोगों से सीधी बात करते हैं जो असल में हमारे शहर बनाते हैं। निर्माण, व्यापार और तकनीक के लीडर्स के साथ उनके संघर्ष और सफलता की कहानी।"
+            "हम उन लोगों से बात करते हैं जो असल में शहर बनाते हैं। हमने बड़े बिजनेस और तकनीक के लीडर्स से उनके संघर्ष और कामयाबी की सच्ची कहानियाँ सुनी हैं।"
           )}
         </motion.p>
 
@@ -74,11 +74,11 @@ export default function SectionHero() {
           className="flex flex-col sm:flex-row gap-6 items-center"
         >
           <button onClick={() => handleScroll('core-idea')} className="group relative px-10 py-4 bg-white text-black font-bold tracking-widest uppercase text-xs transition-colors hover:bg-gray-200">
-            {t("Read The Vision", "हमारा विज़न पढ़ें")}
+            {t("Read The Vision", "हमारी सोच जानें")}
           </button>
           
           <button onClick={() => handleScroll('roundtable')} className="group flex items-center gap-4 text-white text-xs uppercase tracking-widest font-bold border border-white/30 px-10 py-4 transition-colors hover:bg-white hover:text-black">
-            {t("Meet The Speakers", "वक्ताओं से मिलें")}
+            {t("Meet The Speakers", "मेहमानों से मिलें")}
           </button>
         </motion.div>
       </div>

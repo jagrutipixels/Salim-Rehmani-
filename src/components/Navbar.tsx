@@ -33,16 +33,16 @@ export default function Navbar() {
         
         <div className="hidden lg:flex gap-8 text-[10px] uppercase tracking-[0.2em] text-white/60">
           <button onClick={() => handleScroll('core-idea')} className="text-white hover:text-white transition-colors">
-            {t("The Vision", "हमारा विज़न")}
+            {t("The Vision", "हमारी सोच")}
           </button>
           <button onClick={() => handleScroll('roundtable')} className="hover:text-white transition-colors">
-            {t("Speakers", "वक्तागण")}
+            {t("Speakers", "मेहमान")}
           </button>
           <button onClick={() => handleScroll('season1')} className="hover:text-white transition-colors">
-            {t("Chapters", "अध्याय")}
+            {t("Chapters", "कहानियाँ")}
           </button>
           <button onClick={() => handleScroll('impact')} className="hover:text-white transition-colors">
-            {t("Results", "परिणाम")}
+            {t("Results", "असर")}
           </button>
         </div>
         
@@ -90,16 +90,16 @@ export default function Navbar() {
 
             <div className="flex flex-col gap-8 text-xl font-display font-medium tracking-wide mt-12">
               <button onClick={() => handleScroll('core-idea')} className="text-left w-full border-b border-white/10 pb-4">
-                {t("The Vision", "हमारा विज़न")}
+                {t("The Vision", "हमारी सोच")}
               </button>
               <button onClick={() => handleScroll('roundtable')} className="text-left w-full border-b border-white/10 pb-4">
-                {t("Speakers", "वक्तागण")}
+                {t("Speakers", "मेहमान")}
               </button>
               <button onClick={() => handleScroll('season1')} className="text-left w-full border-b border-white/10 pb-4">
-                {t("Chapters", "अध्याय")}
+                {t("Chapters", "कहानियाँ")}
               </button>
               <button onClick={() => handleScroll('impact')} className="text-left w-full border-b border-white/10 pb-4">
-                {t("Results", "परिणाम")}
+                {t("Results", "असर")}
               </button>
               <button onClick={() => handleScroll('contact')} className="text-left w-full border-b border-white/10 pb-4">
                 {t("Contact Founder", "संस्थापक से संपर्क करें")}

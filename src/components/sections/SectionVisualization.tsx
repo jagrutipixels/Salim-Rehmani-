@@ -23,7 +23,7 @@ export default function SectionVisualization() {
             transition={{ delay: 0.2 }}
             className="font-display text-4xl md:text-5xl font-bold text-black"
           >
-            {t("HOW WE TELL THE STORY", "हम कहानी कैसे बताते हैं")}
+            {t("HOW WE TELL THE STORY", "कहानी बताने का तरीका")}
           </motion.h2>
         </div>
 
@@ -38,15 +38,15 @@ export default function SectionVisualization() {
           >
             <div>
                <div className="text-white/50 font-mono text-xs uppercase tracking-widest mb-6">
-                 {t("The Main Event", "मुख्य कार्यक्रम")}
+                 {t("The Main Event", "खास बातचीत")}
                </div>
                <h3 className="text-4xl md:text-6xl font-serif italic text-white mb-6">
-                 {t("Deep Dive", "गहरी बातचीत")} <br/> {t("Interviews", "साक्षात्कार")}
+                 {t("Deep Dive", "गहरी चर्चा")} <br/> {t("Interviews", "इंटरव्यू")}
                </h3>
                <p className="text-white/70 text-xl max-w-lg leading-relaxed font-light">
                  {t(
                    "Long, unedited conversations with industry leaders. We talk about the real struggles, the near-bankruptcies, and the lessons you can't learn in business school.",
-                   "उद्योग के दिग्गजों के साथ लंबी और बिना कांट-छांट की बातचीत। हम असली संघर्षों, लगभग दिवालिया होने की स्थितियों और उन सबकों पर बात करते हैं जो आप बिजनेस स्कूल में नहीं सीख सकते।"
+                   "बड़े लोगों के साथ लंबी और बिना किसी काट-छाँट की बातें। हम उन मुश्किलों और सबकों पर चर्चा करते हैं जो किसी स्कूल में नहीं सिखाए जाते।"
                  )}
                </p>
             </div>
@@ -72,7 +72,7 @@ export default function SectionVisualization() {
                   {t("The Summary", "सारांश")}
                 </div>
                 <h4 className="text-3xl font-bold text-white mb-3">
-                  {t("Quick Reads", "छोटा पाठ")}
+                  {t("Quick Reads", "छोटी कहानियाँ")}
                 </h4>
                 <p className="text-white/60 text-lg font-light">
                   {t("The main takeaways summed up in 5 minutes for busy people.", "व्यस्त लोगों के लिए 5 मिनट में मुख्य जानकारियाँ।")}
@@ -89,15 +89,15 @@ export default function SectionVisualization() {
             >
               <div>
                 <div className="text-white/50 font-mono text-xs uppercase tracking-widest mb-4">
-                  {t("The Proof", "प्रमाण")}
+                  {t("The Proof", "सच्चे उदाहरण")}
                 </div>
                 <h4 className="text-3xl font-bold text-white mb-3">
-                  {t("Real Examples", "सच्चे उदाहरण")}
+                  {t("Real Examples", "रीयल लाइफ केस स्टडी")}
                 </h4>
                 <p className="text-white/60 text-lg font-light">
                   {t(
                     "Actual case studies showing how these ideas work on real construction sites.",
-                    "वास्तविक केस स्टडीज़ जो दिखाती हैं कि ये विचार असली निर्माण स्थलों पर कैसे काम करते हैं।"
+                    "असली उदाहरण जो बताते हैं कि रीयल दुनिया में ये आइडिया कैसे काम करते हैं।"
                   )}
                 </p>
               </div>

@@ -17,14 +17,14 @@ export default function SectionFinal() {
            transition={{ duration: 1.5, ease: "easeOut" }}
         >
           <h2 className="font-display text-4xl md:text-5xl lg:text-7xl font-bold leading-tight mb-8 text-white">
-            "{t("We build the factories.", "हम कारख़ाने बनाते हैं।")} <br className="hidden md:block" />
-            <span className="italic font-serif text-white/70">{t("Let's also define the legacy.", "आइए अब अपना अनुभव भी बाँटें।")}"</span>
+            "{t("We build the factories.", "हम फैक्ट्रियां बनाते हैं।")} <br className="hidden md:block" />
+            <span className="italic font-serif text-white/70">{t("Let's also define the legacy.", "अपनी यादें और अनुभव भी साझा करें।")}"</span>
           </h2>
           
           <div className="w-16 h-[1px] bg-white mx-auto mb-8" />
           
           <p className="max-w-2xl mx-auto text-white/60 text-xl font-light leading-relaxed">
-            {t("This series is designed to preserve real experience to inspire the next wave of builders. This is where the leaders of tomorrow learn from the doers of today.", "यह सीरीज़ असली अनुभवों को सँजोने के लिए बनाई गई है ताकि आने वाले निर्माताओं को प्रेरणा मिल सके। यहीं कल के लीडर्स आज के काम करने वालों से सीखेंगे।")}
+            {t("This series is designed to preserve real experience to inspire the next wave of builders. This is where the leaders of tomorrow learn from the doers of today.", "ये कहानियाँ असली अनुभवों को बचाने के लिए हैं, ताकि नए काम करने वालों को प्रेरणा मिले। यहाँ कल के लीडर्स आज के अनुभवी लोगों से सीखेंगे।")}
           </p>
         </motion.div>
       </div>

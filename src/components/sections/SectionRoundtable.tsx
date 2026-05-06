@@ -8,30 +8,30 @@ export default function SectionRoundtable() {
     {
       id: 1,
       name: t("Salim I. Rehmani", "सलीम आई. रहमानी"),
-      title: t("The Visionary Founder", "दूरदर्शी संस्थापक"),
-      tags: [t("FOUNDER", "संस्थापक")],
-      desc: t("He built a massive roofing company starting with almost nothing. Hear his honest thoughts on working hard and dreaming big.", "उन्होंने एक बहुत बड़ी रूफिंग कंपनी बनाई। कड़ी मेहनत और बड़े सपने देखने के बारे में उनके विचार सुनें।")
+      title: t("The Visionary Founder", "कंपनी के मालिक"),
+      tags: [t("FOUNDER", "मालिक")],
+      desc: t("He built a massive roofing company starting with almost nothing. Hear his honest thoughts on working hard and dreaming big.", "उन्होंने शून्य से शुरुआत कर इतनी बड़ी कंपनी बनाई। उनकी मेहनत और बड़े सपनों के बारे में जानिए।")
     },
     {
       id: 2,
       name: t("Karishma Awalegaonkar", "करिश्मा आवलेगांवकर"),
-      title: t("The Storyteller", "कहानीकार"),
+      title: t("The Storyteller", "कहानी सुनाने वाली"),
       tags: [t("BRANDING", "ब्रांडिंग")],
-      desc: t("She explains how to make industrial businesses relatable, bridging the gap between heavy steel plates and human stories.", "वे बताती हैं कि कैसे भारी स्टील की प्लेटों और इंसानों की कहानियों के बीच संबंध बनाकर व्यवसायों को लोगों से जोड़ा जाए।")
+      desc: t("She explains how to make industrial businesses relatable, bridging the gap between heavy steel plates and human stories.", "वो बताती हैं कि कैसे लोहे की भारी चादरों और मशीनों के पीछे इंसानों की भी अपनी एक कहानी होती है।")
     },
     {
       id: 3,
       name: t("Ankur Sir", "अंकुर सर"),
-      title: t("The Market Expert", "बाज़ार विशेषज्ञ"),
-      tags: [t("MARKET", "बाज़ार")],
-      desc: t("He breaks down where the construction market in India is heading and how the fast-growing cities are changing.", "अंकुर सर समझाते हैं कि भारत में निर्माण बाजार किस दिशा में जा रहा है और तेजी से बढ़ते शहर कैसे बदल रहे हैं।")
+      title: t("The Market Expert", "मार्केट के जानकार"),
+      tags: [t("MARKET", "मार्केट")],
+      desc: t("He breaks down where the construction market in India is heading and how the fast-growing cities are changing.", "अंकुर सर बता रहे हैं कि भारत में निर्माण का काम कहाँ जा रहा है और शहर कैसे बदल रहे हैं।")
     },
     {
       id: 4,
       name: t("Piyush Sir", "पीयूष सर"),
-      title: t("The Tech Innovator", "तकनीक नवप्रवर्तक"),
+      title: t("The Tech Innovator", "तकनीक के जानकार"),
       tags: [t("INNOVATION", "नवाचार")],
-      desc: t("He introduces new software and smarter ways of engineering to modernize old-fashioned manufacturing.", "उन्होंने पुराने निर्माण के तरीकों को आधुनिक बनाने के लिए नए सॉफ्टवेयर और स्मार्ट इंजीनियरिंग के तरीके पेश किए हैं।")
+      desc: t("He introduces new software and smarter ways of engineering to modernize old-fashioned manufacturing.", "वो बता रहे हैं कि कैसे नए जमाने के सॉफ्टवेयर और तकनीक से पुराने कामों को आसान बनाया जा सकता है।")
     }
   ];
 
@@ -46,13 +46,13 @@ export default function SectionRoundtable() {
           className="mb-20 text-center"
         >
           <h2 className="font-display text-4xl md:text-6xl font-bold mb-6 text-white">
-            {t("THE SPEAKERS", "वक्तागण")}
+            {t("THE SPEAKERS", "हमारे मेहमान")}
           </h2>
           <div className="w-16 h-[1px] bg-white mx-auto mb-6" />
           <p className="text-white/60 max-w-2xl mx-auto text-lg font-light">
             {t(
               "Hear directly from the actual people who know it best. From the founders to the tech innovators, we got their honest perspectives on the front lines of the industry.",
-              "सीधे उन लोगों से सुनें जो इसे सबसे अच्छी तरह जानते हैं। संस्थापकों से लेकर तकनीक के जानकारों तक, हमने उद्योग के बारे में उनके सच्चे विचार जाने हैं।"
+              "सीधे उन लोगों से सुनें जो इस काम को सबसे बेहतर जानते हैं। रीयल लाइफ में इंडस्ट्री कैसे चलती है, इस पर उनकी सच्ची राय पायें।"
             )}
           </p>
         </motion.div>

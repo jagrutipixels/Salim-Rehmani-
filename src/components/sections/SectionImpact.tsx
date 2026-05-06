@@ -5,12 +5,12 @@ export default function SectionImpact() {
   const { t } = useLanguage();
 
   const impacts = [
-    { id: "01", title: t("BUILDING AUTHORITY", "पहचान बनाना"), desc: t("Making Faisal Roofing Solution the name everyone looks up to in the industry.", "फैसल रूफिंग सोल्यूशन को इंडस्ट्री में एक ऐसा नाम बनाना जिसे सब आदर्श मानें।") },
-    { id: "02", title: t("THE FOUNDER'S VOICE", "संस्थापक की आवाज़"), desc: t("Helping Salim I. Rehmani share his ideas with a wider audience.", "सलीम आई. रहमानी के विचारों को ज़्यादा से ज़्यादा लोगों तक पहुँचाना।") },
-    { id: "03", title: t("EARNING TRUST", "भरोसा जीतना"), desc: t("Being open and honest to build strong relationships with clients.", "ग्राहकों के साथ मज़बूत संबंध बनाने के लिए पूरी तरह ईमानदार और पारदर्शी होना।") },
-    { id: "04", title: t("PRESERVING THE JOURNEY", "सफ़र को सँजोना"), desc: t("Writing down the tough lessons so the next generation can learn from them.", "कठिन सबकों को लिखना ताकि आने वाली पीढ़ी उनसे सीख सके।") },
-    { id: "05", title: t("ATTRACTING THE BEST", "बेहतरीन लोगों को जोड़ना"), desc: t("Showing the company culture to attract great employees and partners.", "कंपनी की संस्कृति को दिखाना ताकि शानदार कर्मचारी और भागीदार जुड़ सकें।") },
-    { id: "06", title: t("STAYING RELEVANT", "आधुनिक बने रहना"), desc: t("Bringing an old-school industry into the modern digital world.", "एक पुराने उद्योग को आधुनिक डिजिटल दुनिया में लाना।") },
+    { id: "01", title: t("BUILDING AUTHORITY", "बड़ी पहचान"), desc: t("Making Faisal Roofing Solution the name everyone looks up to in the industry.", "इंडस्ट्री में फैसल रूफिंग का नाम और भी बड़ा बनाना।") },
+    { id: "02", title: t("THE FOUNDER'S VOICE", "फाउंडर की बातें"), desc: t("Helping Salim I. Rehmani share his ideas with a wider audience.", "सलीम आई. रहमानी के विचारों को और भी ज़्यादा लोगों तक पहुँचाना।") },
+    { id: "03", title: t("EARNING TRUST", "विश्वास जीतना"), desc: t("Being open and honest to build strong relationships with clients.", "ग्राहकों के साथ खुले मन से बात करके पक्का भरोसा बनाना।") },
+    { id: "04", title: t("PRESERVING THE JOURNEY", "सफर को याद रखना"), desc: t("Writing down the tough lessons so the next generation can learn from them.", "मुश्किल सबकों को लिखकर रखना ताकि अगली पीढ़ी उनसे कुछ सीख सके।") },
+    { id: "05", title: t("ATTRACTING THE BEST", "अच्छे लोगों को जोड़ना"), desc: t("Showing the company culture to attract great employees and partners.", "कंपनी की अच्छी बातें और माहौल दिखाना ताकि बेहतरीन लोग हमारे साथ जुड़ें।") },
+    { id: "06", title: t("STAYING RELEVANT", "जमाने के साथ चलना"), desc: t("Bringing an old-school industry into the modern digital world.", "पुराने तरीके से चलने वाली इंडस्ट्री को आज की डिजिटल दुनिया से जोड़ना।") },
   ];
 
   return (

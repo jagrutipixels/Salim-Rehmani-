@@ -29,19 +29,19 @@ export default function SectionCoreIdea() {
           >
              <h2 className="font-display text-4xl md:text-7xl font-bold leading-[1.1] mb-8">
                {t("MORE THAN", "सिर्फ एक")} <br/>
-               <span className="text-white/40 italic font-serif">{t("JUST A MAGAZINE", "पत्रिका नहीं")}</span>
+               <span className="text-white/40 italic font-serif">{t("JUST A MAGAZINE", "मैगजीन नहीं")}</span>
              </h2>
              <div className="w-full max-w-[100px] h-[1px] bg-white mb-8" />
              <p className="text-white/60 text-xl font-light leading-relaxed mb-6">
                {t(
                  "We are documenting history. The people who make our infrastructure work finally have a real platform to share their genuine knowledge and experiences.",
-                 "हम इतिहास दर्ज कर रहे हैं। हमारे बुनियादी ढांचे को खड़ा करने वाले लोगों के पास अब अपने सच्चे ज्ञान और अनुभवों को साझा करने का एक मंच है।"
+                 "हम यहाँ आज का इतिहास लिख रहे हैं। जो लोग हमारे देश की इमारतें और सड़कें बनाते हैं, उन्हें अपनी असली बातें बताने के लिए एक मंच मिला है।"
                )}
              </p>
              <p className="text-white/60 text-xl font-light leading-relaxed">
                {t(
                  "From small business owners to giant corporate leaders, we're building a space where we all can learn from those who actually do the hard work. No jargon, just truth.",
-                 "छोटे व्यापार मालिकों से लेकर बड़े कॉर्पोरेट लीडर्स तक, हम एक ऐसी जगह बना रहे हैं जहां हम उन लोगों से सीख सकें जो असल में मेहनत करते हैं। कोई दिखावा नहीं, बस सच्चाई।"
+                 "छोटे दुकानदारों से लेकर बड़े कंपनी मालिकों तक, हम एक ऐसी जगह बना रहे हैं जहाँ हम सब उन लोगों से सीख सकें जो ज़मीन पर मेहनत करते हैं। कोई दिखावा नहीं, बस सच्चाई।"
                )}
              </p>
           </motion.div>
@@ -56,22 +56,22 @@ export default function SectionCoreIdea() {
             {[
               { 
                 title: t("Real Talk", "सीधी बात"), 
-                desc: t("Honest conversations, no fluff.", "ईमानदार बातचीत, बिना किसी दिखावे के।"), 
+                desc: t("Honest conversations, no fluff.", "साफ और सच्ची बातें।"), 
                 number: "01" 
               },
               { 
-                title: t("Leadership", "नेतृत्व"), 
-                desc: t("Insights from the top.", "अनुभवी लोगों से विचार।"), 
+                title: t("Leadership", "बड़े लीडर्स"), 
+                desc: t("Insights from the top.", "अनुभवी लोगों के विचार।"), 
                 number: "02" 
               },
               { 
                 title: t("Connection", "संपर्क"), 
-                desc: t("Bringing the industry together.", "पूरी इंडस्ट्री को एक साथ लाना।"), 
+                desc: t("Bringing the industry together.", "साथ मिलकर जुड़ें।"), 
                 number: "03" 
               },
               { 
-                title: t("Trust", "भरोसा"), 
-                desc: t("Built on years of hard work.", "सालों की मेहनत से बना।"), 
+                title: t("Trust", "विश्वास"), 
+                desc: t("Built on years of hard work.", "बरसों की मेहनत का फल।"), 
                 number: "04" 
               },
             ].map((card, i) => (

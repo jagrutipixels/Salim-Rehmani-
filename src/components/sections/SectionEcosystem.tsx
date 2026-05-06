@@ -6,13 +6,13 @@ export default function SectionEcosystem() {
   const { t } = useLanguage();
 
   const platforms = [
-    t("Long-form Articles", "लंबे लेख"),
+    t("Long-form Articles", "बड़े लेख"),
     t("Quick Summaries", "छोटे सारांश"),
-    t("Social Media Posts", "सोशल मीडिया पोस्ट"),
+    t("Social Media Posts", "सोशल मीडिया अपडेट्स"),
     t("Website Articles", "वेबसाइट लेख"),
-    t("Book Chapters", "किताब के अध्याय"),
-    t("Case Studies", "केस स्टडीज़"),
-    t("Whitepapers", "रिपोर्ट्स")
+    t("Book Chapters", "किताब के भाग"),
+    t("Case Studies", "सच्चे उदाहरण"),
+    t("Whitepapers", "खास रिपोर्ट्स")
   ];
 
   return (

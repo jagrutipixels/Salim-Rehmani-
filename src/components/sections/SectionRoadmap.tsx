@@ -5,10 +5,10 @@ export default function SectionRoadmap() {
   const { t } = useLanguage();
 
   const phases = [
-    { number: "01", title: t("Planning & Topic Ideas", "योजना और विषय"), subtitle: t("STEP", "चरण") + " 1", desc: t("We figure out what we want to talk about, find the best stories, and plan the big picture.", "हम तय करते हैं कि हमें किन विषयों पर बात करनी है, बेहतरीन कहानियाँ खोजते हैं और पूरी योजना बनाते हैं।") },
-    { number: "02", title: t("Doing the Interviews", "साक्षात्कार"), subtitle: t("STEP", "चरण") + " 2", desc: t("We sit down with the leaders, record the conversations, and write them up into clear, engaging articles.", "हम लीडर्स के साथ बैठकर बातचीत रिकॉर्ड करते हैं और उसे साफ़ और दिलचस्प लेखों में बदलते हैं।") },
-    { number: "03", title: t("Making It Look Good", "रूप-रंग और डिज़ाइन"), subtitle: t("STEP", "चरण") + " 3", desc: t("We take the written articles and turn them into beautiful website pages, social media posts, and quick summaries.", "हम इन लेखों को शानदार वेबसाइट पेज, सोशल मीडिया पोस्ट और छोटे सारांश में बदलते हैं।") },
-    { number: "04", title: t("Sharing With The World", "दुनिया तक पहुँचाना"), subtitle: t("STEP", "चरण") + " 4", desc: t("We launch the content online, getting it in front of the right people.", "हम इस सामग्री को ऑनलाइन लॉन्च करते हैं और सही लोगों तक पहुँचाते हैं।") },
+    { number: "01", title: t("Planning & Topic Ideas", "योजना और विषय"), subtitle: t("STEP", "कदम") + " 1", desc: t("We figure out what we want to talk about, find the best stories, and plan the big picture.", "हम तय करते हैं कि हमें किन जरूरी बातों पर चर्चा करनी है और अच्छी कहानियां ढूँढते हैं।") },
+    { number: "02", title: t("Doing the Interviews", "बातों का सिलसिला"), subtitle: t("STEP", "कदम") + " 2", desc: t("We sit down with the leaders, record the conversations, and write them up into clear, engaging articles.", "हम बड़े लीडर्स के साथ बैठकर बातचीत करते हैं और उसे आसान भाषा में लिखकर सबके सामने पेश करते हैं।") },
+    { number: "03", title: t("Making It Look Good", "सुंदर डिज़ाइन"), subtitle: t("STEP", "कदम") + " 3", desc: t("We take the written articles and turn them into beautiful website pages, social media posts, and quick summaries.", "हम इन बातों को खूबसूरत वेबसाइट पेज और सोशल मीडिया की मदद से लोगों तक पहुँचाते हैं।") },
+    { number: "04", title: t("Sharing With The World", "दुनिया को बताना"), subtitle: t("STEP", "कदम") + " 4", desc: t("We launch the content online, getting it in front of the right people.", "हम अपना काम ऑनलाइन लॉन्च करते हैं ताकि सही लोगों तक हमारी बात पहुँचे।") },
   ];
 
   return (

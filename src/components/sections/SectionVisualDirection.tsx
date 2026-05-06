@@ -14,10 +14,10 @@ export default function SectionVisualDirection() {
             viewport={{ once: true }}
           >
             <h2 className="font-display text-4xl md:text-5xl font-bold mb-4">
-              {t("THE LOOK & FEEL", "साज-सज्जा")}
+              {t("THE LOOK & FEEL", "कैसा होगा डिजाइन")}
             </h2>
             <p className="text-black/80 text-lg italic font-serif">
-              {t("Making it look as good as it sounds.", "दिखने में उतना ही अच्छा, जितना सुनने में।")}
+              {t("Making it look as good as it sounds.", "सुनने के साथ-साथ देखने में भी शानदार।")}
             </p>
           </motion.div>
           <motion.div
@@ -29,7 +29,7 @@ export default function SectionVisualDirection() {
           >
             {t(
               "We don't just want this content to be readable. We want it to be beautiful. Here is a sneak peek of how we will design the final assets.",
-              "हम केवल इसे पढ़ने योग्य नहीं बल्कि सुंदर बनाना चाहते हैं। यहाँ अंतिम डिज़ाइन की एक झलक है।"
+              "हम सिर्फ लिखने पर नहीं, इसे खूबसूरत बनाने पर भी ध्यान देते हैं। यहाँ एक छोटी सी झलक है कि ये कैसा दिखेगा।"
             )}
           </motion.div>
         </div>
@@ -44,7 +44,7 @@ export default function SectionVisualDirection() {
           >
              <div>
                 <span className="text-xs font-mono text-black/50 tracking-widest uppercase mb-6 block font-bold">
-                  01 / {t("The Fonts", "फ़ॉन्ट")}
+                  01 / {t("The Fonts", "लिखावट")}
                 </span>
                 <h3 className="text-4xl md:text-5xl font-serif italic text-black mb-6">
                   Playfair Display <span className="font-sans not-italic font-bold text-black/70">& Space Grotesk</span>
@@ -52,7 +52,7 @@ export default function SectionVisualDirection() {
                 <p className="text-black/70 max-w-lg font-light leading-relaxed text-lg">
                   {t(
                     "We use classic, easy-to-read text mixed with modern, bold headlines. This makes the text look professional and timeless.",
-                    "हम आधुनिक और बोल्ड हेडलाइन्स के साथ, पढ़ने में आसान और क्लासिक टेक्स्ट का उपयोग करते हैं।"
+                    "हम पढ़ने में आसान और रीयल दिखने वाले शब्दों का तालमेल बिठाते हैं, जो काफी प्रोफेशनल लगता है।"
                   )}
                 </p>
              </div>
@@ -80,7 +80,7 @@ export default function SectionVisualDirection() {
                 <p className="text-black/60 text-sm font-light leading-relaxed">
                   {t(
                     "Keeping it simple. No distractions. Black, white, and shades of gray create a serious, focused reading environment.",
-                    "सरल और बिना किसी अड़चन के। काला, सफेद और ग्रे रंग एक गंभीर और ध्यान केंद्रित करने वाला माहौल बनाते हैं।"
+                    "सरल और साफ। काला, सफेद और ग्रे रंगों का इस्तेमाल पढ़ने के लिए एक अच्छा माहौल बनाता है।"
                   )}
                 </p>
              </div>
@@ -96,15 +96,15 @@ export default function SectionVisualDirection() {
              <div className="flex flex-col md:flex-row gap-12 items-center">
                 <div className="md:w-1/3">
                   <span className="text-xs font-mono text-black/50 tracking-widest uppercase mb-6 block font-bold">
-                    03 / {t("The Layout", "लेआउट")}
+                    03 / {t("The Layout", "डिजाइन")}
                   </span>
                   <h4 className="text-3xl font-bold text-black mb-4">
-                    {t("Room to Breathe", "खुलापन")}
+                    {t("Room to Breathe", "खुला और साफ")}
                   </h4>
                   <p className="text-black/70 font-light leading-relaxed text-lg">
                     {t(
                       "We don't cram too much text onto one page. We leave plenty of space so reading doesn't feel like a chore.",
-                      "हम एक पेज पर बहुत सारा टेक्स्ट नहीं भरते। हम काफी जगह छोड़ते हैं ताकि पढ़ना एक बोझ न लगे।"
+                      "हम एक पेज पर बहुत ज्यादा नहीं लिखते। हम काफी जगह छोड़ते हैं ताकि आप आराम से पढ़ सकें।"
                     )}
                   </p>
                 </div>

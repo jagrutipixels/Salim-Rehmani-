@@ -7,33 +7,33 @@ export default function SectionSeason1() {
   const episodes = [
     { 
       id: 1, 
-      title: t("Starting From Scratch", "शून्य से शुरुआत"), 
+      title: t("Starting From Scratch", "जीरो से शुरुआत"), 
       format: t("The Beginning", "शुरुआत"), 
-      desc: t("How to build an empire when you start with nothing. A story of pure guts and hard work.", "बिना किसी सहारे के एक साम्राज्य कैसे खड़ा करें। हिम्मत और कड़ी मेहनत की एक कहानी।") 
+      desc: t("How to build an empire when you start with nothing. A story of pure guts and hard work.", "बिना किसी सहारे के साम्राज्य खड़ा करना। मेहनत और हिम्मत की एक कहानी।") 
     },
     { 
       id: 2, 
-      title: t("Trust Over Contracts", "कागज़ों से ज़्यादा भरोसे की कीमत"), 
-      format: t("Doing Business", "व्यापार"), 
-      desc: t("Why your word and a handshake still matter more than any signed paper in the real world.", "असली दुनिया में किसी दस्तावेज़ पर हस्ताक्षर करने से ज़्यादा एक-दूसरे पर भरोसा और ज़ुबान क्यों मायने रखती है।") 
+      title: t("Trust Over Contracts", "कागजों से ऊपर भरोसा"), 
+      format: t("Doing Business", "बिजनेस की बातें"), 
+      desc: t("Why your word and a handshake still matter more than any signed paper in the real world.", "असली दुनिया में किसी कागज पर दस्तखत करने से ज्यादा एक-दूसरे पर भरोसा और जुबान की कीमत क्यों होती है।") 
     },
     { 
       id: 3, 
       title: t("The Future of Building", "निर्माण का भविष्य"), 
       format: t("Looking Ahead", "आगे की सोच"), 
-      desc: t("How new technology is changing the old-school construction industry for the better.", "नई तकनीक कैसे पुराने निर्माण उद्योग को बेहतर बनाने के लिए बदल रही है।") 
+      desc: t("How new technology is changing the old-school construction industry for the better.", "नई तकनीक कैसे पुराने निर्माण के तरीकों को बेहतर बना रही है।") 
     },
     { 
       id: 4, 
-      title: t("Making Steel Sexy", "स्टील को आकर्षक बनाना"), 
+      title: t("Making Steel Sexy", "मार्केटिंग का जलवा"), 
       format: t("Marketing", "मार्केटिंग"), 
-      desc: t("How to get people to actually care about industrial products and B2B businesses.", "औद्योगिक उत्पादों और बी-2-बी व्यवसायों में लोगों की दिलचस्पी कैसे जगाएँ।") 
+      desc: t("How to get people to actually care about industrial products and B2B businesses.", "कैसे लोगों को औद्योगिक उत्पादों और बिजनेस के बारे में जानकारी दी जाए।") 
     },
     { 
       id: 5, 
-      title: t("Passing the Baton", "नेतृत्व सौंपना"), 
-      format: t("Leadership", "नेतृत्व"), 
-      desc: t("Building a company strong enough to survive when the founder steps away.", "एक ऐसी कंपनी बनाना जो संस्थापक के जाने के बाद भी मजबूती से खड़ी रहे।") 
+      title: t("Passing the Baton", "काम की जिम्मेदारी सौंपना"), 
+      format: t("Leadership", "लीडरशिप"), 
+      desc: t("Building a company strong enough to survive when the founder steps away.", "एक ऐसी कंपनी बनाना जो मालिक के न रहने पर भी उतनी ही मजबूती से चलती रहे।") 
     },
   ];
 
@@ -47,11 +47,11 @@ export default function SectionSeason1() {
         >
           <div className="flex items-center gap-4 mb-4">
             <span className="w-2 h-2 bg-black" />
-            <span className="text-black uppercase tracking-[0.2em] text-xs font-bold">{t("The Library", "अध्याय सूची")}</span>
+            <span className="text-black uppercase tracking-[0.2em] text-xs font-bold">{t("The Library", "कहानियां")}</span>
           </div>
           <h2 className="font-display text-5xl md:text-7xl font-bold uppercase tracking-tight">
             {t("Building From", "जमीन से")} <br/> 
-            <span className="text-black/40 italic font-serif">{t("The Ground Up", "निर्माण तक")}</span>
+            <span className="text-black/40 italic font-serif">{t("The Ground Up", "शुरुआत तक")}</span>
           </h2>
         </motion.div>
       </div>
@@ -72,7 +72,7 @@ export default function SectionSeason1() {
               <div className="bg-[#f9f9f9] border border-black/5 overflow-hidden relative p-8 flex flex-col justify-between hover:bg-black hover:text-white transition-colors duration-500 h-full min-h-[300px]">
                 
                 <div className="flex justify-between items-start mb-12">
-                  <div className="text-black group-hover:text-white text-xs font-bold tracking-[0.2em] font-mono transition-colors">{t("CHAPTER", "अध्याय")} 0{ep.id}</div>
+                  <div className="text-black group-hover:text-white text-xs font-bold tracking-[0.2em] font-mono transition-colors">{t("CHAPTER", "भाग")} 0{ep.id}</div>
                   <div className="text-[10px] text-black/40 group-hover:text-white/40 uppercase tracking-[0.2em] transition-colors">{ep.format}</div>
                 </div>
 
