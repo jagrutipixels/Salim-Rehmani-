@@ -1,0 +1,87 @@
+import { motion } from 'motion/react';
+import { ArrowRight } from 'lucide-react';
+
+const platforms = [
+  "Long-form Articles",
+  "Quick Summeries",
+  "Social Media Posts",
+  "Website Articles",
+  "Book Chapters",
+  "Case Studies",
+  "Whitepapers"
+];
+
+export default function SectionEcosystem() {
+  return (
+    <section className="py-32 bg-[#000000] text-white overflow-hidden relative border-b border-white/10">
+      <div className="max-w-6xl mx-auto px-6">
+        <div className="flex flex-col lg:flex-row items-center gap-20">
+          
+          <motion.div 
+            initial={{ opacity: 0, x: -50 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 1 }}
+            className="lg:w-1/3"
+          >
+            <h2 className="font-display text-4xl md:text-6xl font-bold mb-6">ONE TALK, <br/>MANY FORMATS</h2>
+            <p className="text-white/60 text-xl font-light leading-relaxed mb-8">
+              We take one really good interview and turn it into all the content you need. Written in simple English, easily readable.
+            </p>
+            <div className="w-32 h-[1px] bg-white/20" />
+          </motion.div>
+
+          <div className="lg:w-2/3 w-full relative">
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,#111_0%,transparent_70%)] opacity-30" />
+            
+            <div className="flex flex-col md:flex-row items-center justify-center gap-12 relative z-10">
+              
+              {/* Origin */}
+              <motion.div 
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8 }}
+                className="w-48 h-48 rounded-full border border-white/40 bg-[#0a0a0a] backdrop-blur-md flex flex-col items-center justify-center p-6 text-center select-none"
+              >
+                <div className="text-white font-display text-5xl mb-2">1</div>
+                <div className="text-xs uppercase tracking-widest font-bold">Good<br/>Interview</div>
+              </motion.div>
+
+              {/* Connector */}
+              <motion.div
+                initial={{ width: 0, opacity: 0 }}
+                whileInView={{ width: 64, opacity: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8, delay: 0.4 }}
+                className="hidden md:flex items-center text-white overflow-hidden"
+              >
+                <div className="h-[1px] w-full bg-white" />
+                <ArrowRight className="w-5 h-5 flex-shrink-0 -ml-2" />
+              </motion.div>
+
+              {/* Distribution */}
+              <div className="flex flex-col gap-3 w-full max-w-sm">
+                {platforms.map((platform, index) => (
+                  <motion.div
+                    key={index}
+                    initial={{ opacity: 0, x: 50 }}
+                    whileInView={{ opacity: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.5, delay: 0.6 + (index * 0.1) }}
+                    className="group border border-white/20 bg-[#111] backdrop-blur px-6 py-4 flex flex-row items-center justify-between hover:bg-white transition-colors cursor-default"
+                  >
+                    <span className="text-sm font-bold tracking-wide text-white group-hover:text-black transition-colors">{platform}</span>
+                    <ArrowRight className="w-4 h-4 text-white/50 group-hover:text-black transform -rotate-45 transition-all" />
+                  </motion.div>
+                ))}
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  );
+}
