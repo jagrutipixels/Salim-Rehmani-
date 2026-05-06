@@ -21,7 +21,7 @@ export default function SectionHero() {
   };
 
   return (
-    <section ref={ref} className="relative h-screen w-full overflow-hidden bg-[#000] flex items-center justify-center border-b border-white/10">
+    <section ref={ref} className="relative min-h-screen md:h-screen w-full overflow-hidden bg-[#000] flex items-center justify-center border-b border-white/10 py-20 md:py-0">
       {/* Pure CSS Background - Minimalist B&W */}
       <motion.div 
         className="absolute inset-0 z-0"
@@ -37,11 +37,11 @@ export default function SectionHero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
-          className="flex items-center justify-center gap-4 mb-8 border border-white/20 rounded-full px-6 py-2 bg-white/5 backdrop-blur-sm"
+          className="flex items-center justify-center gap-3 mb-6 md:mb-8 border border-white/20 rounded-full px-4 md:px-6 py-2 bg-white/5 backdrop-blur-sm mx-auto"
         >
-          <span className="w-2 h-2 rounded-full bg-white"></span>
-          <span className="text-white text-xs uppercase tracking-[0.2em] font-medium">
-            {t("By Faisal Roofing Solution", "फैसल रूफिंग की तरफ से")}
+          <span className="w-1.5 h-1.5 rounded-full bg-white shrink-0"></span>
+          <span className="text-white text-[10px] md:text-xs uppercase tracking-[0.2em] font-medium leading-none">
+            {t("Exclusively made for Faisal Roofing Solution", "खास तौर पर फैसल रूफिंग सॉल्यूशन के लिए")}
           </span>
         </motion.div>
 
@@ -49,7 +49,7 @@ export default function SectionHero() {
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 1.2, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
-          className="font-display text-5xl md:text-7xl lg:text-[100px] font-bold leading-[1] tracking-tight text-white mb-8"
+          className="font-display text-4xl md:text-7xl lg:text-[100px] font-bold leading-[1.1] md:leading-[1] tracking-tight text-white mb-6 md:mb-8 transition-all"
         >
           {t("REAL STORIES", "सच्ची कहानियाँ")} <br/>
           <span className="text-white/50 italic font-serif font-light">{t("OF HARD WORK", "मेहनत और लगन की")}</span>

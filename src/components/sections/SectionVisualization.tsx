@@ -27,15 +27,16 @@ export default function SectionVisualization() {
           </motion.h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px] mt-16">
           {/* Main Large Block */}
           <motion.div 
             initial={{ opacity: 0, scale: 0.95 }}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="md:col-span-8 relative group overflow-hidden bg-[#000000] p-8 md:p-12 flex flex-col justify-between"
+            className="md:col-span-8 relative group overflow-hidden bg-[#000000] p-8 md:p-12 flex flex-col justify-between min-h-[400px] md:min-h-0"
           >
+
             <div>
                <div className="text-white/50 font-mono text-xs uppercase tracking-widest mb-6">
                  {t("The Main Event", "खास बातचीत")}
@@ -65,7 +66,7 @@ export default function SectionVisualization() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="flex-1 relative group overflow-hidden bg-[#0a0a0a] p-8 flex flex-col justify-between"
+              className="flex-1 relative group overflow-hidden bg-[#0a0a0a] p-8 flex flex-col justify-between min-h-[200px]"
             >
               <div>
                 <div className="text-white/50 font-mono text-xs uppercase tracking-widest mb-4">
@@ -85,7 +86,7 @@ export default function SectionVisualization() {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.4 }}
-              className="flex-1 relative group overflow-hidden bg-[#0a0a0a] p-8 flex flex-col justify-between"
+              className="flex-1 relative group overflow-hidden bg-[#0a0a0a] p-8 flex flex-col justify-between min-h-[200px]"
             >
               <div>
                 <div className="text-white/50 font-mono text-xs uppercase tracking-widest mb-4">

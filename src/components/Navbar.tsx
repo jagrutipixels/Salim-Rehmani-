@@ -26,7 +26,7 @@ export default function Navbar() {
         <div className="flex items-center gap-3">
           <img 
             src="https://faisalroofing.com/assets/img/logos/logo.png" 
-            alt="Faisal Roofing Solution Logo" 
+            alt={t("Faisal Roofing Solution Logo", "फैसल रूफिंग सॉल्यूशन लोगो")} 
             className="h-10 md:h-12 object-contain bg-white px-3 py-1 rounded"
           />
         </div>

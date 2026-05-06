@@ -27,7 +27,7 @@ export default function SectionCoreIdea() {
             transition={{ duration: 1, ease: "easeOut" }}
             className="md:w-1/2 flex flex-col justify-center"
           >
-             <h2 className="font-display text-4xl md:text-7xl font-bold leading-[1.1] mb-8">
+             <h2 className="font-display text-3xl md:text-7xl font-bold leading-[1.1] mb-8">
                {t("MORE THAN", "सिर्फ एक")} <br/>
                <span className="text-white/40 italic font-serif">{t("JUST A MAGAZINE", "मैगजीन नहीं")}</span>
              </h2>

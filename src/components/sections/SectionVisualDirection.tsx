@@ -44,17 +44,22 @@ export default function SectionVisualDirection() {
           >
              <div>
                 <span className="text-xs font-mono text-black/50 tracking-widest uppercase mb-6 block font-bold">
-                  01 / {t("The Fonts", "लिखावट")}
+                  01 / {t("Cinematic Production", "सिनेमैटिक प्रोडक्शन")}
                 </span>
                 <h3 className="text-4xl md:text-5xl font-serif italic text-black mb-6">
-                  Playfair Display <span className="font-sans not-italic font-bold text-black/70">& Space Grotesk</span>
+                  {t("Cinema Grade", "सिनेमा लेवल")} <span className="font-sans not-italic font-bold text-black/70">{t("Visuals", "वीडियो क्वालिटी")}</span>
                 </h3>
                 <p className="text-black/70 max-w-lg font-light leading-relaxed text-lg">
                   {t(
-                    "We use classic, easy-to-read text mixed with modern, bold headlines. This makes the text look professional and timeless.",
-                    "हम पढ़ने में आसान और रीयल दिखने वाले शब्दों का तालमेल बिठाते हैं, जो काफी प्रोफेशनल लगता है।"
+                    "We use high-end production standards to capture every story with cinematic clarity. Our approach focuses on high-grade visuals that bring out the true depth and emotion of every conversation.",
+                    "हम बेहतरीन प्रोडक्शन स्टैंडर्ड्स का इस्तेमाल करते हैं ताकि हर कहानी को साफ़ और सुंदर तरीके से दिखाया जा सके। हमारा फोकस ऐसी वीडियो क्वालिटी पर है जो हर बातचीत की गहराई और भावनाओं को खूबसूरती से पेश करे।"
                   )}
                 </p>
+             </div>
+             <div className="mt-8 flex gap-4 text-[10px] items-center text-black/40 font-bold tracking-widest">
+                <span className="border border-black/10 px-3 py-1 rounded">{t("CINEMATIC GRADE", "सिनेमैटिक लेवल")}</span>
+                <span className="border border-black/10 px-3 py-1 rounded">{t("PREMIUM QUALITY", "बेहतरीन क्वालिटी")}</span>
+                <span className="border border-black/10 px-3 py-1 rounded">{t("DOCUMENTARY LOOK", "डॉक्यूमेंट्री लुक")}</span>
              </div>
           </motion.div>
 
@@ -67,20 +72,20 @@ export default function SectionVisualDirection() {
           >
              <div>
                 <span className="text-xs font-mono text-black/50 tracking-widest uppercase mb-6 block font-bold">
-                  02 / {t("The Colors", "रंग")}
+                  02 / {t("Color Grading", "कलर ग्रेडिंग")}
                 </span>
                 <div className="flex gap-4 mb-8">
                   <div className="w-12 h-12 bg-[#000] ring-1 ring-black/20 rounded-full"></div>
-                  <div className="w-12 h-12 bg-[#333] ring-1 ring-black/20 rounded-full"></div>
-                  <div className="w-12 h-12 bg-white ring-1 ring-black/20 rounded-full"></div>
+                  <div className="w-12 h-12 bg-[#222] ring-1 ring-black/20 rounded-full shadow-inner"></div>
+                  <div className="w-12 h-12 bg-[#eeeeee] ring-1 ring-black/20 rounded-full"></div>
                 </div>
                 <h4 className="text-2xl font-bold text-black mb-4">
-                  {t("Black & White", "काला और सफेद")}
+                  {t("The Nordic Tone", "प्रोफेशनल लुक")}
                 </h4>
                 <p className="text-black/60 text-sm font-light leading-relaxed">
                   {t(
-                    "Keeping it simple. No distractions. Black, white, and shades of gray create a serious, focused reading environment.",
-                    "सरल और साफ। काला, सफेद और ग्रे रंगों का इस्तेमाल पढ़ने के लिए एक अच्छा माहौल बनाता है।"
+                    "Each frame is color-graded to a neutral, moody palette. This creates a focused, high-end atmosphere suitable for serious leadership conversations.",
+                    "हर सीन को प्रोफेशनल तरीके से एडिट किया जाता है ताकि रंगों का तालमेल सही रहे और वीडियो देखने में काफी प्रीमियम और गंभीर लगे।"
                   )}
                 </p>
              </div>
@@ -96,25 +101,27 @@ export default function SectionVisualDirection() {
              <div className="flex flex-col md:flex-row gap-12 items-center">
                 <div className="md:w-1/3">
                   <span className="text-xs font-mono text-black/50 tracking-widest uppercase mb-6 block font-bold">
-                    03 / {t("The Layout", "डिजाइन")}
+                    03 / {t("Documentary Style", "डॉक्यूमेंट्री स्टाइल")}
                   </span>
                   <h4 className="text-3xl font-bold text-black mb-4">
-                    {t("Room to Breathe", "खुला और साफ")}
+                    {t("Unpolished Truth", "सच्ची और सीधी बात")}
                   </h4>
                   <p className="text-black/70 font-light leading-relaxed text-lg">
                     {t(
-                      "We don't cram too much text onto one page. We leave plenty of space so reading doesn't feel like a chore.",
-                      "हम एक पेज पर बहुत ज्यादा नहीं लिखते। हम काफी जगह छोड़ते हैं ताकि आप आराम से पढ़ सकें।"
+                      "We focus on authentic reactions and raw moments. Our minimalist layout and slow-paced transitions ensure the viewer stays focused on the story, not the distractions.",
+                      "हम बनावटीपन से दूर रीयल रिएक्शंस पर ध्यान देते हैं। हमारी एडिटिंग एकदम साफ और शांत होती है ताकि आपका पूरा ध्यान सिर्फ कहानी और लीडर्स की बातों पर रहे।"
                     )}
                   </p>
                 </div>
                 
-                <div className="md:w-2/3 w-full bg-[#f9f9f9] p-8 border border-black/10 rounded-md">
-                   <div className="w-1/2 h-2 bg-black/20 rounded mb-4"></div>
-                   <div className="w-3/4 h-8 bg-black/40 rounded mb-8"></div>
-                   <div className="w-full h-1 bg-black/10 rounded mb-4"></div>
-                   <div className="w-[90%] h-1 bg-black/10 rounded mb-4"></div>
-                   <div className="w-4/5 h-1 bg-black/10 rounded"></div>
+                <div className="md:w-2/3 w-full bg-[#f9f9f9] p-8 border border-black/10 rounded-md relative overflow-hidden h-[200px] flex items-center justify-center">
+                   <div className="absolute inset-0 bg-gradient-to-br from-gray-200 to-transparent opacity-50"></div>
+                   <div className="relative z-10 text-center">
+                      <div className="w-12 h-12 border-2 border-black/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                         <div className="w-0 h-0 border-t-[6px] border-t-transparent border-l-[10px] border-l-black/40 border-b-[6px] border-b-transparent ml-1"></div>
+                      </div>
+                      <div className="text-[10px] font-bold tracking-[0.3em] text-black/30">CINEMATIC 4K</div>
+                   </div>
                 </div>
              </div>
           </motion.div>

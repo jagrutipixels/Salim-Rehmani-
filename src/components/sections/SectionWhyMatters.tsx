@@ -16,7 +16,7 @@ export default function SectionWhyMatters() {
           <div className="text-black text-xs uppercase tracking-[0.3em] font-bold mb-8">
             {t("Why Are We Doing This?", "हम ऐसा क्यों कर रहे हैं?")}
           </div>
-          <h2 className="font-display text-4xl md:text-5xl lg:text-7xl font-bold mb-12 leading-[1.05]">
+          <h2 className="font-display text-3xl md:text-5xl lg:text-7xl font-bold mb-12 leading-[1.05]">
             {t("NOBODY TALKS ABOUT", "कोई इस बारे में बात नहीं करता कि")} <br className="hidden md:block"/>
             <span className="italic font-serif text-black/50">{t("HOW THE SAUSAGE IS MADE.", "कि परदे के पीछे असलियत क्या है।")}</span>
           </h2>

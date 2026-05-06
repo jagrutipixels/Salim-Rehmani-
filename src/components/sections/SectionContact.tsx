@@ -4,7 +4,7 @@ export default function SectionContact() {
   const { t } = useLanguage();
 
   return (
-    <footer className="py-24 bg-[#111111] text-center relative flex flex-col items-center">
+    <footer className="pt-24 pb-32 bg-[#111111] text-center relative flex flex-col items-center px-6">
       <div className="max-w-4xl mx-auto px-6 mb-16">
         <h2 className="font-display text-2xl md:text-4xl font-medium tracking-tight text-white mb-6">
           {t("Building More Than Industry.", "सिर्फ काम ही नहीं,")} <br/><span className="text-white/60 italic font-serif">{t("Building Legacy.", "हम एक पहचान बना रहे हैं।")}</span>

@@ -5,7 +5,7 @@ export default function SectionFinal() {
   const { t } = useLanguage();
 
   return (
-    <section className="h-[70vh] relative flex items-center justify-center bg-[#000000] overflow-hidden border-t border-white/10">
+    <section className="min-h-[70vh] py-24 md:py-32 relative flex items-center justify-center bg-[#000000] overflow-hidden border-t border-white/10">
       {/* Background Gradient */}
       <div className="absolute inset-0 z-0 bg-[#000000]" />
 
@@ -16,7 +16,7 @@ export default function SectionFinal() {
            viewport={{ once: true }}
            transition={{ duration: 1.5, ease: "easeOut" }}
         >
-          <h2 className="font-display text-4xl md:text-5xl lg:text-7xl font-bold leading-tight mb-8 text-white">
+          <h2 className="font-display text-3xl md:text-5xl lg:text-7xl font-bold leading-tight mb-8 text-white">
             "{t("We build the factories.", "हम फैक्ट्रियां बनाते हैं।")} <br className="hidden md:block" />
             <span className="italic font-serif text-white/70">{t("Let's also define the legacy.", "अपनी यादें और अनुभव भी साझा करें।")}"</span>
           </h2>
